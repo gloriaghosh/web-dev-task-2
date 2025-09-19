@@ -1,0 +1,115 @@
+/* Global styles */
+body {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background-color: #ffd6e7; /* light pink */
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2 {
+  font-family: "Times New Roman", serif;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Navigation using Flexbox */
+header {
+  background: #e75480; /* dark pink */
+  color: white;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Grid Layout for main sections */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+form, #todo {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #e75480; /* dark pink */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #d63b6b;
+}
+
+/* To-do list items */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #ffe6f1;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+li button {
+  background-color: #e75480;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
